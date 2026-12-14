@@ -1,0 +1,515 @@
+[
+ {
+  "id": 1,
+  "claim": "Drinking hot lemon water cures cancer",
+  "aliases": [
+   "lemon paani se cancer theek ho jata hai",
+   "nimbu pani cancer cure",
+   "लेमन वॉटर से कैंसर ठीक होता है"
+  ],
+  "verdict": "false",
+  "evidence": "No clinical evidence shows lemon water cures or treats cancer. Cancer treatment needs oncologist-led care such as surgery, chemotherapy or radiotherapy.",
+  "source": "Cancer Research UK",
+  "tier": 1,
+  "date": "2024-03",
+  "topic": "health",
+  "language": "en"
+ },
+ {
+  "id": 2,
+  "claim": "5G towers spread COVID-19",
+  "aliases": [
+   "5G tower se corona failta hai",
+   "5G se corona virus"
+  ],
+  "verdict": "false",
+  "evidence": "Viruses cannot travel on radio waves or mobile networks. COVID-19 spreads in countries without 5G networks.",
+  "source": "WHO Mythbusters",
+  "tier": 1,
+  "date": "2023-05",
+  "topic": "technology",
+  "language": "en"
+ },
+ {
+  "id": 3,
+  "claim": "Eating garlic prevents COVID-19",
+  "aliases": [
+   "lehsun khane se corona nahi hota"
+  ],
+  "verdict": "false",
+  "evidence": "Garlic has some antimicrobial properties, but there is no evidence it protects people from COVID-19.",
+  "source": "WHO Mythbusters",
+  "tier": 1,
+  "date": "2023-05",
+  "topic": "health",
+  "language": "en"
+ },
+ {
+  "id": 4,
+  "claim": "Vaccines cause autism",
+  "aliases": [
+   "vaccine se autism hota hai"
+  ],
+  "verdict": "false",
+  "evidence": "Large studies across millions of children found no link between vaccines and autism.",
+  "source": "CDC / WHO",
+  "tier": 1,
+  "date": "2023-09",
+  "topic": "health",
+  "language": "en"
+ },
+ {
+  "id": 5,
+  "claim": "The Great Wall of China is visible from space with the naked eye",
+  "aliases": [
+   "Great Wall space se dikhti hai"
+  ],
+  "verdict": "false",
+  "evidence": "Astronauts report the Wall is not visible to the naked eye from low Earth orbit; it is narrow and blends with terrain.",
+  "source": "NASA",
+  "tier": 1,
+  "date": "2022-10",
+  "topic": "education",
+  "language": "en"
+ },
+ {
+  "id": 6,
+  "claim": "Humans use only 10 percent of their brain",
+  "aliases": [
+   "hum sirf 10 percent dimag use karte hain",
+   "humans use 10% brain"
+  ],
+  "verdict": "false",
+  "evidence": "Brain imaging shows activity across virtually all brain regions; there is no dormant 90 percent.",
+  "source": "Scientific American",
+  "tier": 2,
+  "date": "2023-01",
+  "topic": "education",
+  "language": "en"
+ },
+ {
+  "id": 7,
+  "claim": "Lightning never strikes the same place twice",
+  "aliases": [
+   "bijli kabhi same jagah dobara nahi girti"
+  ],
+  "verdict": "false",
+  "evidence": "Lightning often strikes the same place repeatedly; tall structures are struck many times a year.",
+  "source": "NOAA National Weather Service",
+  "tier": 1,
+  "date": "2023-06",
+  "topic": "education",
+  "language": "en"
+ },
+ {
+  "id": 8,
+  "claim": "Microwave ovens make food radioactive",
+  "aliases": [
+   "microwave khana radioactive bana deta hai"
+  ],
+  "verdict": "false",
+  "evidence": "Microwaves heat food with non-ionising radiation. They do not make food radioactive.",
+  "source": "US FDA",
+  "tier": 1,
+  "date": "2022-08",
+  "topic": "health",
+  "language": "en"
+ },
+ {
+  "id": 9,
+  "claim": "Sugar makes children hyperactive",
+  "aliases": [
+   "sugar khane se bachche hyper ho jate hain"
+  ],
+  "verdict": "false",
+  "evidence": "Controlled trials have found no effect of sugar on children's behaviour; the belief is driven by expectation.",
+  "source": "BMJ review",
+  "tier": 2,
+  "date": "2022-12",
+  "topic": "health",
+  "language": "en"
+ },
+ {
+  "id": 10,
+  "claim": "Cracking knuckles causes arthritis",
+  "aliases": [
+   "knuckle todne se arthritis hota hai"
+  ],
+  "verdict": "false",
+  "evidence": "Studies have not found a link between knuckle cracking and osteoarthritis.",
+  "source": "Harvard Health",
+  "tier": 2,
+  "date": "2023-02",
+  "topic": "health",
+  "language": "en"
+ },
+ {
+  "id": 11,
+  "claim": "Government is giving free laptops to all students, click the link and enter your Aadhaar and OTP",
+  "aliases": [
+   "sarkar free laptop de rahi hai link par click karo aadhaar otp daalo",
+   "free laptop scheme link aadhaar",
+   "National Student Laptop Scheme 2026 free laptop WhatsApp link",
+   "students ko free laptop scheme 2026 link"
+  ],
+  "verdict": "misleading",
+  "evidence": "Government schemes are announced on official ministry portals and PIB. Unsolicited links asking for Aadhaar, OTP or bank details are a known phishing pattern; verify on the official portal first. PIB Fact Check and All India Radio have also debunked the 'National Student Laptop Scheme 2026' message as fake.",
+  "source": "PIB Fact Check / CERT-In advisories",
+  "tier": 1,
+  "date": "2024-06",
+  "topic": "government announcements",
+  "language": "en"
+ },
+ {
+  "id": 12,
+  "claim": "WhatsApp will start charging users unless you forward this message",
+  "aliases": [
+   "whatsapp paid hone wala hai sabko forward karo",
+   "forward this message to avoid whatsapp charges"
+  ],
+  "verdict": "false",
+  "evidence": "Chain messages claiming WhatsApp will become paid have circulated for years and are hoaxes. WhatsApp has said it remains free.",
+  "source": "WhatsApp Help Center",
+  "tier": 1,
+  "date": "2023-04",
+  "topic": "technology",
+  "language": "en"
+ },
+ {
+  "id": 13,
+  "claim": "The Earth is flat",
+  "aliases": [
+   "prithvi flat hai",
+   "dharti chapti hai"
+  ],
+  "verdict": "false",
+  "evidence": "Satellite imagery, ship circumnavigation, time zones and lunar eclipses all show the Earth is an oblate spheroid.",
+  "source": "NASA",
+  "tier": 1,
+  "date": "2023-03",
+  "topic": "education",
+  "language": "en"
+ },
+ {
+  "id": 14,
+  "claim": "Water boils at 100 degrees Celsius at sea level",
+  "aliases": [
+   "pani sea level par 100 degree par ubalta hai"
+  ],
+  "verdict": "supported",
+  "evidence": "At standard atmospheric pressure (sea level) pure water boils at 100 degrees Celsius.",
+  "source": "NIST",
+  "tier": 1,
+  "date": "2022-05",
+  "topic": "education",
+  "language": "en"
+ },
+ {
+  "id": 15,
+  "claim": "The Constitution of India came into effect on 26 January 1950",
+  "aliases": [
+   "bharat ka samvidhan 26 january 1950 ko lagu hua"
+  ],
+  "verdict": "supported",
+  "evidence": "The Constitution was adopted on 26 November 1949 and came into force on 26 January 1950, celebrated as Republic Day.",
+  "source": "Government of India (Constitution of India portal)",
+  "tier": 1,
+  "date": "2023-01",
+  "topic": "education",
+  "language": "en"
+ },
+ {
+  "id": 16,
+  "claim": "Eating carrots gives you night vision",
+  "aliases": [
+   "gajar khane se raat mein dikhta hai"
+  ],
+  "verdict": "misleading",
+  "evidence": "Vitamin A is needed for normal vision, but extra carrots do not improve night vision in healthy people. The myth was popularised by WWII propaganda.",
+  "source": "Smithsonian Magazine",
+  "tier": 2,
+  "date": "2022-11",
+  "topic": "health",
+  "language": "en"
+ },
+ {
+  "id": 17,
+  "claim": "Vitamin C prevents the common cold",
+  "aliases": [
+   "vitamin C se cold nahi hota"
+  ],
+  "verdict": "misleading",
+  "evidence": "Regular vitamin C does not prevent colds in the general population; it may slightly shorten their duration.",
+  "source": "Cochrane Review",
+  "tier": 1,
+  "date": "2023-07",
+  "topic": "health",
+  "language": "en"
+ },
+ {
+  "id": 18,
+  "claim": "Bats are blind",
+  "aliases": [
+   "chamgadad andhe hote hain"
+  ],
+  "verdict": "false",
+  "evidence": "All bat species can see; many also use echolocation to navigate in the dark.",
+  "source": "National Geographic",
+  "tier": 2,
+  "date": "2022-09",
+  "topic": "education",
+  "language": "en"
+ },
+ {
+  "id": 19,
+  "claim": "Shaving makes hair grow back thicker",
+  "aliases": [
+   "shave karne se baal ghane ugte hain"
+  ],
+  "verdict": "false",
+  "evidence": "Shaving cuts hair at the surface and does not change thickness, colour or growth rate.",
+  "source": "Mayo Clinic",
+  "tier": 1,
+  "date": "2023-04",
+  "topic": "health",
+  "language": "en"
+ },
+ {
+  "id": 20,
+  "claim": "Sharks never get cancer",
+  "aliases": [
+   "shark ko cancer nahi hota"
+  ],
+  "verdict": "false",
+  "evidence": "Sharks do develop cancers and tumours. The claim was used to sell shark cartilage supplements, which have no proven anti-cancer effect.",
+  "source": "National Cancer Institute",
+  "tier": 1,
+  "date": "2023-02",
+  "topic": "health",
+  "language": "en"
+ },
+ {
+  "id": 21,
+  "claim": "Police or CBI can put you under digital arrest on a video call",
+  "aliases": [
+   "digital arrest video call par CBI police",
+   "digital arrest kanooni hai"
+  ],
+  "verdict": "false",
+  "evidence": "There is no legal concept of 'digital arrest'. Genuine agencies do not arrest or demand money over video calls; the government has warned of this scam. Hang up and report at cybercrime.gov.in or 1930.",
+  "source": "Ministry of Home Affairs / I4C advisory",
+  "tier": 1,
+  "date": "2024-11",
+  "topic": "government announcements",
+  "language": "en"
+ },
+ {
+  "id": 22,
+  "claim": "Chandrayaan-3 landed near the Moon's south polar region in August 2023",
+  "aliases": [
+   "Chandrayaan-3 ne chand ke south pole ke paas landing ki"
+  ],
+  "verdict": "supported",
+  "evidence": "ISRO's Chandrayaan-3 lander touched down on 23 August 2023 near the lunar south polar region, making India the fourth country to soft-land on the Moon.",
+  "source": "ISRO",
+  "tier": 1,
+  "date": "2023-08",
+  "topic": "technology",
+  "language": "en"
+ },
+ {
+  "id": 23,
+  "claim": "UPI is operated by the National Payments Corporation of India",
+  "aliases": [
+   "UPI NPCI chalata hai"
+  ],
+  "verdict": "supported",
+  "evidence": "Unified Payments Interface (UPI) is an instant payment system developed and operated by NPCI.",
+  "source": "NPCI",
+  "tier": 1,
+  "date": "2024-01",
+  "topic": "technology",
+  "language": "en"
+ },
+ {
+  "id": 24,
+  "claim": "Swimming right after eating causes cramps and drowning",
+  "aliases": [
+   "khana khane ke baad swimming karne se doob jate hain"
+  ],
+  "verdict": "misleading",
+  "evidence": "There is no documented evidence that swimming after a meal causes fatal cramps; a full stomach may cause mild discomfort.",
+  "source": "American Red Cross",
+  "tier": 1,
+  "date": "2022-07",
+  "topic": "health",
+  "language": "en"
+ },
+ {
+  "id": 25,
+  "claim": "Mount Everest is the highest mountain above sea level",
+  "aliases": [
+   "Everest sabse unchi choti hai"
+  ],
+  "verdict": "supported",
+  "evidence": "Mount Everest, at about 8,849 metres above sea level, is Earth's highest mountain above sea level.",
+  "source": "National Geographic / Survey of Nepal & China",
+  "tier": 1,
+  "date": "2020-12",
+  "topic": "education",
+  "language": "en"
+ },
+ {
+  "id": 26,
+  "claim": "Drinking cow urine cures all diseases",
+  "aliases": [
+   "gaumutra se sab bimariyan theek hoti hain"
+  ],
+  "verdict": "false",
+  "evidence": "There is no clinical evidence that cow urine cures diseases; ICMR and medical bodies advise against such claims, and it can carry harmful bacteria.",
+  "source": "ICMR / medical literature",
+  "tier": 1,
+  "date": "2023-10",
+  "topic": "health",
+  "language": "en"
+ },
+ {
+  "id": 27,
+  "claim": "Online job offer asks you to pay a registration fee to get hired",
+  "aliases": [
+   "job ke liye registration fee deni padegi",
+   "work from home job pay fee first"
+  ],
+  "verdict": "misleading",
+  "evidence": "Genuine employers do not charge candidates to hire them. Upfront-fee job offers are a common scam pattern flagged by cyber-crime advisories.",
+  "source": "I4C / National Cyber Crime Portal",
+  "tier": 1,
+  "date": "2024-08",
+  "topic": "jobs",
+  "language": "en"
+ },
+ {
+  "id": 28,
+  "claim": "Three blue ticks on WhatsApp mean the government has taken a screenshot and will monitor your calls and social media",
+  "aliases": [
+   "whatsapp triple tick government screenshot",
+   "3 blue tick govt monitoring whatsapp",
+   "teen blue tick sarkar nigrani"
+  ],
+  "verdict": "false",
+  "evidence": "PIB Fact Check has called this viral message fake. The government has not issued any such WhatsApp monitoring guidelines, and WhatsApp has no third blue tick that means government screenshot.",
+  "source": "PIB Fact Check",
+  "tier": 1,
+  "date": "2025-08",
+  "topic": "government announcements",
+  "language": "en"
+ },
+ {
+  "id": 29,
+  "claim": "PM Modi is giving free mobile recharge to everyone; click the link to claim it",
+  "aliases": [
+   "free recharge modi sarkar link",
+   "sabko free mobile recharge mil raha hai",
+   "free recharge after Bihar win"
+  ],
+  "verdict": "false",
+  "evidence": "PIB Fact Check flagged the free government mobile recharge message as fake. Such links are a phishing or data-theft pattern; do not click or share them.",
+  "source": "PIB Fact Check",
+  "tier": 1,
+  "date": "2025-11",
+  "topic": "government announcements",
+  "language": "en"
+ },
+ {
+  "id": 30,
+  "claim": "WhatsApp and Instagram will be shut down in India",
+  "aliases": [
+   "whatsapp instagram band ho jayenge india mein",
+   "WhatsApp Instagram India shutdown"
+  ],
+  "verdict": "false",
+  "evidence": "Fact-checkers found no government order or company notice shutting down WhatsApp or Instagram in India; the viral claim is a hoax.",
+  "source": "OneIndia Fact Check / PIB",
+  "tier": 2,
+  "date": "2025-06",
+  "topic": "technology",
+  "language": "en"
+ },
+ {
+  "id": 31,
+  "claim": "Government has set a final deadline to apply for birth certificates after which they will not be issued",
+  "aliases": [
+   "birth certificate final deadline sarkar",
+   "birth certificate apply last date"
+  ],
+  "verdict": "false",
+  "evidence": "PIB Fact Check debunked the viral claim of a final deadline for applying for birth certificates.",
+  "source": "PIB Fact Check",
+  "tier": 1,
+  "date": "2026-04",
+  "topic": "government announcements",
+  "language": "en"
+ },
+ {
+  "id": 32,
+  "claim": "India's GDP grew 7.9% in the July-September 2026 quarter (Q2 FY27)",
+  "aliases": [
+   "India GDP 7.9 percent Q2 FY27",
+   "bharat ki GDP 7.9 prtishat badhi",
+   "GDP growth 7.9% September quarter 2026"
+  ],
+  "verdict": "supported",
+  "evidence": "Government data released on 30 November 2026 showed India's real GDP grew 7.9% in Q2 FY27, up from 7.8% in the previous quarter, led by manufacturing and services.",
+  "source": "Ministry of Statistics (NSO) via Business Today / Outlook",
+  "tier": 1,
+  "date": "2026-11",
+  "topic": "economy",
+  "language": "en"
+ },
+ {
+  "id": 33,
+  "claim": "RBI raised the repo rate by 50 basis points to 6% in its December 2026 policy",
+  "aliases": [
+   "RBI repo rate 6 percent hike December 2026",
+   "RBI ne repo rate 50 bps badhaya",
+   "repo rate hiked to 6%"
+  ],
+  "verdict": "supported",
+  "evidence": "The RBI Monetary Policy Committee, led by Governor Sanjay Malhotra, raised the repo rate by 50 basis points to 6% in December 2026, citing broadening inflation.",
+  "source": "RBI / Goodreturns / Swarajya",
+  "tier": 1,
+  "date": "2026-12",
+  "topic": "economy",
+  "language": "en"
+ },
+ {
+  "id": 34,
+  "claim": "Apply now for National Sports Scholarship 2026-27 through this WhatsApp link",
+  "aliases": [
+   "National Sports Scholarship 2026-27 apply link",
+   "sports scholarship 2026-27 whatsapp link"
+  ],
+  "verdict": "false",
+  "evidence": "The viral National Sports Scholarship 2026-27 message has been flagged as a fake scheme and scam link by PIB Fact Check.",
+  "source": "PIB Fact Check via CareerIndia",
+  "tier": 2,
+  "date": "2026-08",
+  "topic": "education",
+  "language": "en"
+ },
+ {
+  "id": 35,
+  "claim": "New government rules will shut down 11 crore TVs and raise cable and DTH charges by 4 to 6 times",
+  "aliases": [
+   "TV band ho jayenge cable DTH charges 6 guna",
+   "rules will shut down TVs raise DTH charges"
+  ],
+  "verdict": "false",
+  "evidence": "PIB Fact Check called this fake. The draft Telecommunications (Television, Radio and Associated Services) Rules, 2026 contain no fee increase and no shutdown, and are open for consultation.",
+  "source": "PIB Fact Check via All India Radio",
+  "tier": 1,
+  "date": "2026-07",
+  "topic": "government announcements",
+  "language": "en"
+ }
+]

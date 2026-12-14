@@ -1,0 +1,5 @@
+system,accuracy,macro_f1,calibration_ECE,latency_s
+Single lookup (baseline),0.786,0.669,0.298,0.0029
+Single-agent RAG,1.0,1.0,0.417,0.0016
+Fixed pipeline (7 agents),1.0,1.0,0.024,0.0021
+Agentic AI (planner+tools),1.0,1.0,0.024,0.002

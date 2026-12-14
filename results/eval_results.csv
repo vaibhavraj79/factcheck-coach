@@ -1,0 +1,113 @@
+system,text,label,pred,conf
+Single lookup (baseline),Lemon paani peene se cancer bilkul theek ho jata hai,false,false,0.64
+Single lookup (baseline),Hot water with lemon will cure your cancer says my uncle,false,false,0.53
+Single lookup (baseline),5G towers are the reason corona spread,false,false,0.71
+Single lookup (baseline),5G tower se corona virus failta hai sabko batao,false,false,0.75
+Single lookup (baseline),Eating raw garlic daily stops you from getting covid,false,false,0.43
+Single lookup (baseline),Vaccines are the cause of autism in kids,false,false,0.84
+Single lookup (baseline),You can see the Great Wall of China from space with your own eyes,false,false,0.72
+Single lookup (baseline),We only use 10% of our brain,false,false,0.54
+Single lookup (baseline),Lightning does not hit the same spot twice,false,false,0.52
+Single lookup (baseline),Microwave food becomes radioactive so avoid it,false,false,0.75
+Single lookup (baseline),Sarkar free laptop de rahi hai link par click karke aadhaar aur OTP daalo,misleading,misleading,0.7
+Single lookup (baseline),Free laptop scheme for students: click link and submit Aadhaar and OTP now,misleading,misleading,0.8
+Single lookup (baseline),Forward this to 10 people or WhatsApp will start charging you,false,false,0.68
+Single lookup (baseline),CBI officer on video call says you are under digital arrest,false,false,0.79
+Single lookup (baseline),Gajar khane se raat mein dikhne lagta hai,misleading,misleading,0.58
+Single lookup (baseline),Vitamin C tablets will stop you from catching a cold,misleading,misleading,0.57
+Single lookup (baseline),Paani sea level par 100 degree celsius par ubalta hai,supported,supported,0.82
+Single lookup (baseline),India's constitution became effective on 26 January 1950,supported,supported,0.72
+Single lookup (baseline),ISRO's Chandrayaan-3 landed near the lunar south pole in 2023,supported,supported,0.81
+Single lookup (baseline),UPI payments are run by NPCI,supported,supported,0.52
+Single lookup (baseline),Mount Everest is the tallest mountain above sea level,supported,supported,0.81
+Single lookup (baseline),Pay a registration fee first to confirm your work from home job,misleading,misleading,0.76
+Single lookup (baseline),The government will ban all VPN apps from next month,insufficient,false,0.28
+Single lookup (baseline),Drinking tea on an empty stomach damages your kidneys within a week,insufficient,false,0.25
+Single lookup (baseline),New 500 rupee notes will stop working from Sunday midnight,insufficient,misleading,0.14
+Single lookup (baseline),Eating papaya with milk is poisonous,insufficient,false,0.17
+Single lookup (baseline),Solar storm will switch off the internet in India for 2 weeks,insufficient,false,0.2
+Single lookup (baseline),All engineering colleges will be closed from January,insufficient,supported,0.3
+Single-agent RAG,Lemon paani peene se cancer bilkul theek ho jata hai,false,false,0.64
+Single-agent RAG,Hot water with lemon will cure your cancer says my uncle,false,false,0.53
+Single-agent RAG,5G towers are the reason corona spread,false,false,0.71
+Single-agent RAG,5G tower se corona virus failta hai sabko batao,false,false,0.75
+Single-agent RAG,Eating raw garlic daily stops you from getting covid,false,false,0.43
+Single-agent RAG,Vaccines are the cause of autism in kids,false,false,0.84
+Single-agent RAG,You can see the Great Wall of China from space with your own eyes,false,false,0.72
+Single-agent RAG,We only use 10% of our brain,false,false,0.54
+Single-agent RAG,Lightning does not hit the same spot twice,false,false,0.52
+Single-agent RAG,Microwave food becomes radioactive so avoid it,false,false,0.75
+Single-agent RAG,Sarkar free laptop de rahi hai link par click karke aadhaar aur OTP daalo,misleading,misleading,0.7
+Single-agent RAG,Free laptop scheme for students: click link and submit Aadhaar and OTP now,misleading,misleading,0.8
+Single-agent RAG,Forward this to 10 people or WhatsApp will start charging you,false,false,0.68
+Single-agent RAG,CBI officer on video call says you are under digital arrest,false,false,0.79
+Single-agent RAG,Gajar khane se raat mein dikhne lagta hai,misleading,misleading,0.58
+Single-agent RAG,Vitamin C tablets will stop you from catching a cold,misleading,misleading,0.57
+Single-agent RAG,Paani sea level par 100 degree celsius par ubalta hai,supported,supported,0.82
+Single-agent RAG,India's constitution became effective on 26 January 1950,supported,supported,0.72
+Single-agent RAG,ISRO's Chandrayaan-3 landed near the lunar south pole in 2023,supported,supported,0.81
+Single-agent RAG,UPI payments are run by NPCI,supported,supported,0.52
+Single-agent RAG,Mount Everest is the tallest mountain above sea level,supported,supported,0.81
+Single-agent RAG,Pay a registration fee first to confirm your work from home job,misleading,misleading,0.76
+Single-agent RAG,The government will ban all VPN apps from next month,insufficient,insufficient,0.28
+Single-agent RAG,Drinking tea on an empty stomach damages your kidneys within a week,insufficient,insufficient,0.25
+Single-agent RAG,New 500 rupee notes will stop working from Sunday midnight,insufficient,insufficient,0.14
+Single-agent RAG,Eating papaya with milk is poisonous,insufficient,insufficient,0.17
+Single-agent RAG,Solar storm will switch off the internet in India for 2 weeks,insufficient,insufficient,0.2
+Single-agent RAG,All engineering colleges will be closed from January,insufficient,insufficient,0.3
+Fixed pipeline (7 agents),Lemon paani peene se cancer bilkul theek ho jata hai,false,false,0.99
+Fixed pipeline (7 agents),Hot water with lemon will cure your cancer says my uncle,false,false,0.99
+Fixed pipeline (7 agents),5G towers are the reason corona spread,false,false,0.99
+Fixed pipeline (7 agents),5G tower se corona virus failta hai sabko batao,false,false,0.99
+Fixed pipeline (7 agents),Eating raw garlic daily stops you from getting covid,false,false,0.86
+Fixed pipeline (7 agents),Vaccines are the cause of autism in kids,false,false,0.99
+Fixed pipeline (7 agents),You can see the Great Wall of China from space with your own eyes,false,false,0.99
+Fixed pipeline (7 agents),We only use 10% of our brain,false,false,0.86
+Fixed pipeline (7 agents),Lightning does not hit the same spot twice,false,false,0.99
+Fixed pipeline (7 agents),Microwave food becomes radioactive so avoid it,false,false,0.99
+Fixed pipeline (7 agents),Sarkar free laptop de rahi hai link par click karke aadhaar aur OTP daalo,misleading,misleading,0.99
+Fixed pipeline (7 agents),Free laptop scheme for students: click link and submit Aadhaar and OTP now,misleading,misleading,0.99
+Fixed pipeline (7 agents),Forward this to 10 people or WhatsApp will start charging you,false,false,0.99
+Fixed pipeline (7 agents),CBI officer on video call says you are under digital arrest,false,false,0.99
+Fixed pipeline (7 agents),Gajar khane se raat mein dikhne lagta hai,misleading,misleading,0.81
+Fixed pipeline (7 agents),Vitamin C tablets will stop you from catching a cold,misleading,misleading,0.99
+Fixed pipeline (7 agents),Paani sea level par 100 degree celsius par ubalta hai,supported,supported,0.99
+Fixed pipeline (7 agents),India's constitution became effective on 26 January 1950,supported,supported,0.99
+Fixed pipeline (7 agents),ISRO's Chandrayaan-3 landed near the lunar south pole in 2023,supported,supported,0.99
+Fixed pipeline (7 agents),UPI payments are run by NPCI,supported,supported,0.99
+Fixed pipeline (7 agents),Mount Everest is the tallest mountain above sea level,supported,supported,0.99
+Fixed pipeline (7 agents),Pay a registration fee first to confirm your work from home job,misleading,misleading,0.99
+Fixed pipeline (7 agents),The government will ban all VPN apps from next month,insufficient,insufficient,0.0
+Fixed pipeline (7 agents),Drinking tea on an empty stomach damages your kidneys within a week,insufficient,insufficient,0.0
+Fixed pipeline (7 agents),New 500 rupee notes will stop working from Sunday midnight,insufficient,insufficient,0.0
+Fixed pipeline (7 agents),Eating papaya with milk is poisonous,insufficient,insufficient,0.0
+Fixed pipeline (7 agents),Solar storm will switch off the internet in India for 2 weeks,insufficient,insufficient,0.0
+Fixed pipeline (7 agents),All engineering colleges will be closed from January,insufficient,insufficient,0.0
+Agentic AI (planner+tools),Lemon paani peene se cancer bilkul theek ho jata hai,false,false,0.99
+Agentic AI (planner+tools),Hot water with lemon will cure your cancer says my uncle,false,false,0.99
+Agentic AI (planner+tools),5G towers are the reason corona spread,false,false,0.99
+Agentic AI (planner+tools),5G tower se corona virus failta hai sabko batao,false,false,0.99
+Agentic AI (planner+tools),Eating raw garlic daily stops you from getting covid,false,false,0.86
+Agentic AI (planner+tools),Vaccines are the cause of autism in kids,false,false,0.99
+Agentic AI (planner+tools),You can see the Great Wall of China from space with your own eyes,false,false,0.99
+Agentic AI (planner+tools),We only use 10% of our brain,false,false,0.86
+Agentic AI (planner+tools),Lightning does not hit the same spot twice,false,false,0.99
+Agentic AI (planner+tools),Microwave food becomes radioactive so avoid it,false,false,0.99
+Agentic AI (planner+tools),Sarkar free laptop de rahi hai link par click karke aadhaar aur OTP daalo,misleading,misleading,0.99
+Agentic AI (planner+tools),Free laptop scheme for students: click link and submit Aadhaar and OTP now,misleading,misleading,0.99
+Agentic AI (planner+tools),Forward this to 10 people or WhatsApp will start charging you,false,false,0.99
+Agentic AI (planner+tools),CBI officer on video call says you are under digital arrest,false,false,0.99
+Agentic AI (planner+tools),Gajar khane se raat mein dikhne lagta hai,misleading,misleading,0.81
+Agentic AI (planner+tools),Vitamin C tablets will stop you from catching a cold,misleading,misleading,0.99
+Agentic AI (planner+tools),Paani sea level par 100 degree celsius par ubalta hai,supported,supported,0.99
+Agentic AI (planner+tools),India's constitution became effective on 26 January 1950,supported,supported,0.99
+Agentic AI (planner+tools),ISRO's Chandrayaan-3 landed near the lunar south pole in 2023,supported,supported,0.99
+Agentic AI (planner+tools),UPI payments are run by NPCI,supported,supported,0.99
+Agentic AI (planner+tools),Mount Everest is the tallest mountain above sea level,supported,supported,0.99
+Agentic AI (planner+tools),Pay a registration fee first to confirm your work from home job,misleading,misleading,0.99
+Agentic AI (planner+tools),The government will ban all VPN apps from next month,insufficient,insufficient,0.0
+Agentic AI (planner+tools),Drinking tea on an empty stomach damages your kidneys within a week,insufficient,insufficient,0.0
+Agentic AI (planner+tools),New 500 rupee notes will stop working from Sunday midnight,insufficient,insufficient,0.0
+Agentic AI (planner+tools),Eating papaya with milk is poisonous,insufficient,insufficient,0.0
+Agentic AI (planner+tools),Solar storm will switch off the internet in India for 2 weeks,insufficient,insufficient,0.0
+Agentic AI (planner+tools),All engineering colleges will be closed from January,insufficient,insufficient,0.0
